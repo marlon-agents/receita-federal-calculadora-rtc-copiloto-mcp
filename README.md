@@ -5,6 +5,10 @@
 [![Testes Automatizados](https://img.shields.io/badge/Testes-20%2F20%20Aprovados-22c55e?style=for-the-badge)](.github/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-f59e0b?style=for-the-badge)](LICENSE)
 
+## Prévia
+
+[![Prévia da landing page](docs/2-landing.png)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+
 > **Página Web Oficial (GitHub Pages):** [https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
 **Servidor Model Context Protocol (MCP) oficial e Copiloto Fiscal de IA Zero-Alucinação** para a **Reforma Tributária Brasileira (LC 214/2025 e NT 2026.005)** — abrangendo **CBS, IBS, Imposto Seletivo (IS), Simples Nacional, Base Unificada 2026–2033, XML NF-e/NFC-e/NFS-e e emissão de DANFSe PDF** — integrado aos contratos oficiais dos 3 repositórios abertos da **Calculadora RTC da Receita Federal do Brasil**:
