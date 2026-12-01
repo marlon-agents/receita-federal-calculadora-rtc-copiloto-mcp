@@ -1,0 +1,62 @@
+services:
+  rfb-mcp-copilot-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rfb-rtc-mcp-copilot-api
+    ports:
+      - "8010:8010"
+    environment:
+      RFB_MODE: ${RFB_MODE:-auto}
+      RFB_REGIME_REGULAR_URL: ${RFB_REGIME_REGULAR_URL:-http://rfb-regime-regular:8080/api/calculadora}
+      RFB_SIMPLES_NACIONAL_URL: ${RFB_SIMPLES_NACIONAL_URL:-http://rfb-simples-nacional:8082/api}
+      RFB_DANFSE_URL: ${RFB_DANFSE_URL:-http://rfb-danfse:8081}
+      RFB_GATEWAY_URL: ${RFB_GATEWAY_URL:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    command: ["rfb-copilot", "serve-api", "--host", "0.0.0.0", "--port", "8010"]
+    restart: unless-stopped
+
+  rfb-mcp-copilot-mcp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rfb-rtc-mcp-copilot-mcp
+    ports:
+      - "8011:8011"
+    environment:
+      RFB_MODE: ${RFB_MODE:-auto}
+      RFB_REGIME_REGULAR_URL: ${RFB_REGIME_REGULAR_URL:-http://rfb-regime-regular:8080/api/calculadora}
+      RFB_SIMPLES_NACIONAL_URL: ${RFB_SIMPLES_NACIONAL_URL:-http://rfb-simples-nacional:8082/api}
+      RFB_DANFSE_URL: ${RFB_DANFSE_URL:-http://rfb-danfse:8081}
+      RFB_GATEWAY_URL: ${RFB_GATEWAY_URL:-}
+    command: ["rfb-copilot", "mcp-serve", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8011"]
+    restart: unless-stopped
+
+  # ===========================================================================
+  # Perfil opcional: 3 serviços oficiais da Receita Federal (Reforma Tributária)
+  # Ative com: docker compose --profile rfb-official up -d
+  # ===========================================================================
+  rfb-regime-regular:
+    image: ${RFB_REGIME_REGULAR_IMAGE:-ghcr.io/receitafederal/calculadora-rtc-regime-regular:latest}
+    container_name: rfb-calculadora-regime-regular
+    profiles: ["rfb-official"]
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  rfb-simples-nacional:
+    image: ${RFB_SIMPLES_NACIONAL_IMAGE:-ghcr.io/receitafederal/calculadora-rtc-simples-nacional:latest}
+    container_name: rfb-calculadora-simples-nacional
+    profiles: ["rfb-official"]
+    ports:
+      - "8082:8082"
+    restart: unless-stopped
+
+  rfb-danfse:
+    image: ${RFB_DANFSE_IMAGE:-ghcr.io/receitafederal/calculadora-rtc-gerador-danfse:latest}
+    container_name: rfb-gerador-danfse
+    profiles: ["rfb-official"]
+    ports:
+      - "8081:8081"
+    restart: unless-stopped

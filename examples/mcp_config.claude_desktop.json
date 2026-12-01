@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "rfb-rtc-mcp-copilot": {
+      "command": "rfb-copilot",
+      "args": [
+        "mcp-serve",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "RFB_MODE": "auto",
+        "RFB_REGIME_REGULAR_URL": "http://localhost:8080/api/calculadora",
+        "RFB_SIMPLES_NACIONAL_URL": "http://localhost:8082/api",
+        "RFB_DANFSE_URL": "http://localhost:8081",
+        "RFB_GATEWAY_URL": ""
+      }
+    }
+  }
+}
