@@ -9,9 +9,11 @@
 
 [![Prévia da landing page](docs/2-landing.png)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
-> **Página Web Oficial (GitHub Pages):** [https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+> **Projeto open source independente (MIT), sem vínculo com a Receita Federal.** Usa as calculadoras abertas da Receita e não substitui consultoria tributária.
 
-**Servidor Model Context Protocol (MCP) oficial e Copiloto Fiscal de IA Zero-Alucinação** para a **Reforma Tributária Brasileira (LC 214/2025 e NT 2026.005)** — abrangendo **CBS, IBS, Imposto Seletivo (IS), Simples Nacional, Base Unificada 2026–2033, XML NF-e/NFC-e/NFS-e e emissão de DANFSe PDF** — integrado aos contratos oficiais dos 3 repositórios abertos da **Calculadora RTC da Receita Federal do Brasil**:
+> **Página Web (GitHub Pages):** [https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+
+**Servidor Model Context Protocol (MCP) e Copiloto Fiscal de IA Zero-Alucinação** para a **Reforma Tributária Brasileira (LC 214/2025 e NT 2026.005)** — abrangendo **CBS, IBS, Imposto Seletivo (IS), Simples Nacional, Base Unificada 2026–2033, XML NF-e/NFC-e/NFS-e e emissão de DANFSe PDF** — integrado aos contratos oficiais dos 3 repositórios abertos da **Calculadora RTC da Receita Federal do Brasil**:
 
 1. [`ReceitaFederal/calculadora-rtc-regime-regular`](https://github.com/ReceitaFederal) (`http://localhost:8080/api/calculadora`) — CBS, IBS UF/Municipal, Imposto Seletivo, `memoriaCalculo` e XML `<IBSCBS>`/`<IS>`
 2. [`ReceitaFederal/calculadora-rtc-simples-nacional`](https://github.com/ReceitaFederal) (`http://localhost:8082/api`) — Observabilidade (Assistido & Não-Assistido `tpDoc=91`), Fator R, Sublimite e diagnósticos `VSN-001`..`VSN-040`
