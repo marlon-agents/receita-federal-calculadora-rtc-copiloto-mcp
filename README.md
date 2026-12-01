@@ -7,7 +7,7 @@
 
 ## Prévia
 
-[![Prévia da landing page](docs/1-landing.png)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+[![Prévia da landing page](docs/2-landing.png)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
 > **Página Web Oficial (GitHub Pages):** [https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
