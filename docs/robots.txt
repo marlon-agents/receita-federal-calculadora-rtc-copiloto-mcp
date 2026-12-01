@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/sitemap.xml

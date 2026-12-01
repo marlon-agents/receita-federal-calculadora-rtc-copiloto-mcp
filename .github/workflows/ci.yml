@@ -1,0 +1,47 @@
+name: CI — Testes, Linter e Validação MCP
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  qualidade-python:
+    name: Pytest, Ruff e Smoke Test CLI/MCP (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - name: Clonar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Instalar dependências do projeto
+        run: uv pip install --system -e ".[dev]"
+
+      - name: Executar linter Ruff
+        run: ruff check src tests
+
+      - name: Executar suíte de testes Pytest
+        env:
+          RFB_MODE: sandbox
+        run: pytest -v
+
+      - name: Verificar CLI e configurações JSON/SEO
+        env:
+          RFB_MODE: sandbox
+        run: |
+          rfb-copilot tools --json > /dev/null
+          rfb-copilot ask "Explique o erro REG-011" --mode sandbox --json > /dev/null
+          python -c "import json, pathlib, re, xml.etree.ElementTree as ET; [json.loads(p.read_text(encoding='utf-8')) for p in pathlib.Path('examples').glob('*.json')]; ET.fromstring(pathlib.Path('docs/sitemap.xml').read_bytes()); html = pathlib.Path('docs/index.html').read_text(encoding='utf-8'); ld = re.search(r'<script type=\"application/ld\+json\">(.*?)</script>', html, re.S); assert ld and json.loads(ld.group(1)); print('Validacao JSON/XML/JSON-LD OK')"

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Receita Federal — Calculadora RTC: Copiloto Fiscal e Servidor MCP"
+message: "Se você utilizar este software em estudos tributários, integrações fiscais ou artigos técnicos sobre a Reforma Tributária Brasileira (LC 214/2025), cite-o utilizando os metadados abaixo."
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp"
+url: "https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/"
+authors:
+  - name: "Marlon Ferreira"
+    alias: "marlonferreira1800-hue"
+keywords:
+  - receita-federal
+  - reforma-tributaria
+  - calculadora-rtc
+  - lc-214-2025
+  - nt-2026-005
+  - cbs
+  - ibs
+  - imposto-seletivo
+  - simples-nacional
+  - danfse
+  - mcp
+  - copiloto-fiscal
+abstract: "Servidor Model Context Protocol (MCP) oficial e Copiloto Fiscal de IA Zero-Alucinação para a Reforma Tributária Brasileira (LC 214/2025 e NT 2026.005), compatível com as calculadoras oficiais da Receita Federal (Regime Regular, Simples Nacional e Gerador DANFSe)."
