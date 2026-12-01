@@ -1,43 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Receita Federal Calculadora RTC — Copiloto Fiscal e Servidor MCP">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071021"/>
-      <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0b2920"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="url(#bg)"/>
-  <rect x="44" y="44" width="1112" height="542" rx="24" fill="#0f172a" fill-opacity="0.78" stroke="#1e3a5f" stroke-width="2"/>
-  <rect x="84" y="88" width="445" height="38" rx="19" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5"/>
-  <text x="106" y="113" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">COMPATÍVEL COM RECEITA FEDERAL • LC 214/2025 &amp; NT 2026.005</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Copiloto Fiscal de IA e Servidor MCP — Calculadora RTC da Receita Federal (LC 214/2025)">
+  <rect width="1200" height="630" fill="#FAF8F5"/>
 
-  <text x="84" y="206" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">Calculadora RTC</text>
-  <text x="84" y="268" fill="url(#accent)" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Copiloto Fiscal e Servidor MCP</text>
+  <!-- Editorial paper margin & hairline frame -->
+  <rect x="36" y="36" width="1128" height="558" rx="14" fill="#FFFFFF" stroke="#DDD6C9" stroke-width="1.5"/>
+  <rect x="36" y="36" width="1128" height="6" rx="3" fill="#B45309"/>
 
-  <text x="84" y="330" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="24">10 Ferramentas Determinísticas (Zero-Alucinação) para IA na Reforma Tributária</text>
-  <text x="84" y="366" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="21">CBS • IBS UF/Municipal • Imposto Seletivo • Simples Nacional &amp; Fator R • XML • DANFSe PDF</text>
+  <!-- Subtle vertical editorial divider -->
+  <line x1="760" y1="78" x2="760" y2="516" stroke="#E5DFD3" stroke-width="1.2"/>
 
-  <g transform="translate(84, 420)">
-    <rect x="0" y="0" width="235" height="90" rx="14" fill="#1e293b" stroke="#334155"/>
-    <text x="20" y="38" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">10 Ferramentas</text>
-    <text x="20" y="68" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">FastMCP stdio / HTTP / SSE</text>
+  <!-- Top eyebrow -->
+  <rect x="78" y="84" width="388" height="34" rx="17" fill="#F2EFE9" stroke="#D9D1C3"/>
+  <circle cx="98" cy="101" r="4.5" fill="#2D6A4F"/>
+  <text x="114" y="106" fill="#2D6A4F" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4">RECEITA FEDERAL · LC 214/2025 &amp; NT 2026.005</text>
 
-    <rect x="255" y="0" width="235" height="90" rx="14" fill="#1e293b" stroke="#334155"/>
-    <text x="275" y="38" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">60 Códigos</text>
-    <text x="275" y="68" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">REG-001..020 &amp; VSN-001..040</text>
+  <!-- Main serif headline -->
+  <text x="78" y="198" fill="#181615" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="-0.8">Copiloto Fiscal IA</text>
+  <text x="78" y="258" fill="#B45309" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-style="italic" font-weight="700" letter-spacing="-0.6">&amp; Servidor MCP</text>
 
-    <rect x="510" y="0" width="245" height="90" rx="14" fill="#1e293b" stroke="#334155"/>
-    <text x="530" y="38" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">Zero API Key</text>
-    <text x="530" y="68" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Roteador PT-BR + Gemini/OpenAI</text>
+  <!-- Lead text -->
+  <text x="78" y="318" fill="#4A453F" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="21">Cálculo tributário determinístico zero-alucinação para</text>
+  <text x="78" y="348" fill="#4A453F" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="21">CBS, IBS, Imposto Seletivo, Simples Nacional e DANFSe.</text>
 
-    <rect x="775" y="0" width="257" height="90" rx="14" fill="#1e293b" stroke="#334155"/>
-    <text x="795" y="38" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">Motor Híbrido</text>
-    <text x="795" y="68" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16">RFB_MODE=auto | live | sandbox</text>
+  <!-- Editorial stats strip -->
+  <line x1="78" y1="392" x2="716" y2="392" stroke="#E5DFD3" stroke-width="1"/>
+  <g font-family="Inter, Segoe UI, system-ui, sans-serif">
+    <text x="78" y="432" fill="#181615" font-family="Georgia, serif" font-size="30" font-weight="700">10</text>
+    <text x="78" y="456" fill="#6E675F" font-size="14" font-weight="600">Ferramentas MCP</text>
+
+    <text x="242" y="432" fill="#181615" font-family="Georgia, serif" font-size="30" font-weight="700">60</text>
+    <text x="242" y="456" fill="#6E675F" font-size="14" font-weight="600">Erros REG / VSN</text>
+
+    <text x="404" y="432" fill="#2D6A4F" font-family="Georgia, serif" font-size="30" font-weight="700">0</text>
+    <text x="404" y="456" fill="#6E675F" font-size="14" font-weight="600">Chave API Obrigatória</text>
+
+    <text x="598" y="432" fill="#B45309" font-family="Georgia, serif" font-size="30" font-weight="700">MIT</text>
+    <text x="598" y="456" fill="#6E675F" font-size="14" font-weight="600">Código Aberto</text>
   </g>
 
-  <text x="84" y="556" fill="#64748b" font-family="Consolas, monospace" font-size="17">github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp</text>
+  <!-- Right editorial MCP preview card -->
+  <rect x="794" y="88" width="330" height="416" rx="12" fill="#F2EFE9" stroke="#DDD6C9" stroke-width="1.2"/>
+  <text x="818" y="122" fill="#6E675F" font-family="Consolas, ui-monospace, monospace" font-size="13" font-weight="700">SESSÃO MCP · JSON-RPC 2.0</text>
+  <line x1="818" y1="138" x2="1100" y2="138" stroke="#DDD6C9" stroke-width="1"/>
+
+  <rect x="818" y="156" width="282" height="62" rx="8" fill="#FFFFFF" stroke="#E3DDD3"/>
+  <text x="832" y="180" fill="#6E675F" font-family="Inter, sans-serif" font-size="12" font-weight="700">PERGUNTA PT-BR</text>
+  <text x="832" y="202" fill="#181615" font-family="Inter, sans-serif" font-size="14" font-weight="600">"Explique o erro REG-011"</text>
+
+  <rect x="818" y="234" width="282" height="106" rx="8" fill="#181615"/>
+  <text x="832" y="258" fill="#E6B88A" font-family="Consolas, ui-monospace, monospace" font-size="12">tools/call → explicar_erro_fiscal</text>
+  <text x="832" y="282" fill="#E5DFD3" font-family="Consolas, ui-monospace, monospace" font-size="12">{"codigo": "REG-011",</text>
+  <text x="832" y="302" fill="#E5DFD3" font-family="Consolas, ui-monospace, monospace" font-size="12"> "ncm": "02013000",</text>
+  <text x="832" y="322" fill="#A7F3D0" font-family="Consolas, ui-monospace, monospace" font-size="12"> "corrigir": "cClassTrib 200003"}</text>
+
+  <rect x="818" y="356" width="282" height="126" rx="8" fill="#FFFFFF" stroke="#2D6A4F" stroke-opacity="0.45"/>
+  <text x="832" y="382" fill="#2D6A4F" font-family="Inter, sans-serif" font-size="12" font-weight="700">RESPOSTA DETERMINÍSTICA</text>
+  <text x="832" y="406" fill="#181615" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Cesta Básica Nacional (-100%)</text>
+  <text x="832" y="428" fill="#4A453F" font-family="Inter, sans-serif" font-size="13">Substitua 200035 por 200003</text>
+  <text x="832" y="448" fill="#4A453F" font-family="Inter, sans-serif" font-size="13">com CST 200 (Art. 125 LC 214).</text>
+  <text x="832" y="470" fill="#B45309" font-family="Consolas, ui-monospace, monospace" font-size="11.5">ROUND_HALF_UP · 0 alucinações</text>
+
+  <!-- Footer bar -->
+  <line x1="78" y1="532" x2="1124" y2="532" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="78" y="566" fill="#6E675F" font-family="Consolas, ui-monospace, monospace" font-size="16">github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp</text>
+  <text x="900" y="566" fill="#2D6A4F" font-family="Inter, sans-serif" font-size="14" font-weight="700">Antigravity · Claude · Cursor</text>
 </svg>
