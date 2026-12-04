@@ -5,11 +5,11 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-01"
 license: MIT
-repository-code: "https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp"
-url: "https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/"
+repository-code: "https://github.com/marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp"
+url: "https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/"
 authors:
   - name: "Marlon Ferreira"
-    alias: "marlonferreira1800-hue"
+    alias: "marlon-agents"
 keywords:
   - receita-federal
   - reforma-tributaria
