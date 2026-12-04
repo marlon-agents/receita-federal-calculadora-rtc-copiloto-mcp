@@ -11,7 +11,7 @@ Agradecemos o interesse em contribuir para o **Copiloto Fiscal e Servidor MCP da
 ## Como Configurar o Ambiente Local
 
 ```bash
-git clone https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp.git
+git clone https://github.com/marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp.git
 cd receita-federal-calculadora-rtc-copiloto-mcp
 
 uv venv .venv

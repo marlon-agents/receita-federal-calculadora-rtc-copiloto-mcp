@@ -61,6 +61,6 @@
 
   <!-- Footer bar -->
   <line x1="78" y1="532" x2="1124" y2="532" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="78" y="566" fill="#6E675F" font-family="Consolas, ui-monospace, monospace" font-size="16">github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp</text>
+  <text x="78" y="566" fill="#6E675F" font-family="Consolas, ui-monospace, monospace" font-size="16">github.com/marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp</text>
   <text x="900" y="566" fill="#2D6A4F" font-family="Inter, sans-serif" font-size="14" font-weight="700">Antigravity · Claude · Cursor</text>
 </svg>

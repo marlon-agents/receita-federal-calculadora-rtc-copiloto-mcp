@@ -1,17 +1,17 @@
 # Receita Federal — Calculadora RTC: Copiloto Fiscal de IA e Servidor MCP
 
-[![Página Web (GitHub Pages)](https://img.shields.io/badge/P%C3%A1gina%20Web-GitHub%20Pages-10b981?style=for-the-badge)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+[![Página Web (GitHub Pages)](https://img.shields.io/badge/P%C3%A1gina%20Web-GitHub%20Pages-10b981?style=for-the-badge)](https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 [![Compatível com Receita Federal](https://img.shields.io/badge/Receita%20Federal-LC%20214%2F2025%20%26%20NT%202026.005-0ea5e9?style=for-the-badge)](https://github.com/ReceitaFederal)
 [![Testes Automatizados](https://img.shields.io/badge/Testes-20%2F20%20Aprovados-22c55e?style=for-the-badge)](.github/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-f59e0b?style=for-the-badge)](LICENSE)
 
 ## Prévia
 
-[![Prévia da landing page](docs/2-landing.png)](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+[![Prévia da landing page](docs/2-landing.png)](https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
 > **Projeto open source independente (MIT), sem vínculo com a Receita Federal.** Usa as calculadoras abertas da Receita e não substitui consultoria tributária.
 
-> **Página Web (GitHub Pages):** [https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
+> **Página Web (GitHub Pages):** [https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/](https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/)
 
 **Servidor Model Context Protocol (MCP) e Copiloto Fiscal de IA Zero-Alucinação** para a **Reforma Tributária Brasileira (LC 214/2025 e NT 2026.005)** — abrangendo **CBS, IBS, Imposto Seletivo (IS), Simples Nacional, Base Unificada 2026–2033, XML NF-e/NFC-e/NFS-e e emissão de DANFSe PDF** — integrado aos contratos oficiais dos 3 repositórios abertos da **Calculadora RTC da Receita Federal do Brasil**:
 
@@ -27,10 +27,10 @@ Suporta também roteamento opcional via **API Gateway Unificada** (`RFB_GATEWAY_
 
 | Projeto | Finalidade | Repositório GitHub | Página Web (GitHub Pages) |
 |---|---|---|---|
-| **API Gateway e SDK (Python/TS)** | Gateway FastAPI unificado, SDK Python/TypeScript e CLI para orquestrar as 3 APIs da Receita Federal | [`receita-federal-calculadora-rtc-api-sdk`](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-api-sdk) | [Acessar Página Web](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-api-sdk/) |
-| **Copiloto Fiscal e Servidor MCP** *(este repositório)* | Servidor FastMCP com 10 ferramentas determinísticas, 3 recursos, 2 prompts, Copiloto PT-BR Zero-Alucinação, API FastAPI e CLI | [`receita-federal-calculadora-rtc-copiloto-mcp`](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp) | [Acessar Página Web](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-copiloto-mcp/) |
-| **Auditor Fiscal em Lote (2026–2033)** | Auditoria em lote de XML NF-e/NFC-e/NFS-e, ZIP, CSV e Excel com simulador da transição 2026–2033 e relatórios PDF/XLSX | [`receita-federal-calculadora-rtc-auditor-lote`](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-auditor-lote) | [Acessar Página Web](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-auditor-lote/) |
-| **Simulador Web Full-Stack** | Interface React + FastAPI com 5 módulos visuais: Comparador de Regimes, Base Unificada, Dados Abertos, Estúdio XML e Emissor DANFSe PDF | [`receita-federal-calculadora-rtc-simulador-web`](https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-simulador-web) | [Acessar Página Web](https://marlonferreira1800-hue.github.io/receita-federal-calculadora-rtc-simulador-web/) |
+| **API Gateway e SDK (Python/TS)** | Gateway FastAPI unificado, SDK Python/TypeScript e CLI para orquestrar as 3 APIs da Receita Federal | [`receita-federal-calculadora-rtc-api-sdk`](https://github.com/marlon-agents/receita-federal-calculadora-rtc-api-sdk) | [Acessar Página Web](https://marlon-agents.github.io/receita-federal-calculadora-rtc-api-sdk/) |
+| **Copiloto Fiscal e Servidor MCP** *(este repositório)* | Servidor FastMCP com 10 ferramentas determinísticas, 3 recursos, 2 prompts, Copiloto PT-BR Zero-Alucinação, API FastAPI e CLI | [`receita-federal-calculadora-rtc-copiloto-mcp`](https://github.com/marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp) | [Acessar Página Web](https://marlon-agents.github.io/receita-federal-calculadora-rtc-copiloto-mcp/) |
+| **Auditor Fiscal em Lote (2026–2033)** | Auditoria em lote de XML NF-e/NFC-e/NFS-e, ZIP, CSV e Excel com simulador da transição 2026–2033 e relatórios PDF/XLSX | [`receita-federal-calculadora-rtc-auditor-lote`](https://github.com/marlon-agents/receita-federal-calculadora-rtc-auditor-lote) | [Acessar Página Web](https://marlon-agents.github.io/receita-federal-calculadora-rtc-auditor-lote/) |
+| **Simulador Web Full-Stack** | Interface React + FastAPI com 5 módulos visuais: Comparador de Regimes, Base Unificada, Dados Abertos, Estúdio XML e Emissor DANFSe PDF | [`receita-federal-calculadora-rtc-simulador-web`](https://github.com/marlon-agents/receita-federal-calculadora-rtc-simulador-web) | [Acessar Página Web](https://marlon-agents.github.io/receita-federal-calculadora-rtc-simulador-web/) |
 
 Repositórios oficiais de origem: [**github.com/ReceitaFederal**](https://github.com/ReceitaFederal).
 
@@ -100,7 +100,7 @@ Requisitos: Python 3.10+ e [`uv`](https://docs.astral.sh/uv/).
 
 ```bash
 # 1. Clonar e instalar em modo editável com dependências de desenvolvimento
-git clone https://github.com/marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp.git
+git clone https://github.com/marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp.git
 cd receita-federal-calculadora-rtc-copiloto-mcp
 
 uv venv .venv
