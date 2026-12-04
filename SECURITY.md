@@ -17,7 +17,7 @@
 Caso identifique uma falha de segurança (por exemplo, injeção em XML, exposição indevida de dados fiscais, SSRF ou execução arbitrária):
 
 1. **Não abra uma issue pública** contendo detalhes exploráveis.
-2. Utilize a aba **Security -> Advisories -> Report a vulnerability** no repositório GitHub (`marlonferreira1800-hue/receita-federal-calculadora-rtc-copiloto-mcp`) ou entre em contato de forma privada com os mantenedores.
+2. Utilize a aba **Security -> Advisories -> Report a vulnerability** no repositório GitHub (`marlon-agents/receita-federal-calculadora-rtc-copiloto-mcp`) ou entre em contato de forma privada com os mantenedores.
 3. Inclua passos mínimos de reprodução, versão afetada e impacto estimado.
 
 Confirmaremos o recebimento em até 48 horas úteis e trabalharemos em uma correção prioritária com divulgação coordenada.
